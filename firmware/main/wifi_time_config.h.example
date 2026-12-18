@@ -1,0 +1,4 @@
+#pragma once
+
+#define CDP_WIFI_SSID "YOUR_WIFI_NAME"
+#define CDP_WIFI_PASSWORD "YOUR_WIFI_PASSWORD"

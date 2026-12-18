@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "TYPE_C_F") (type "KiCad") (uri "${KIPRJMOD}/libraries/TYPE-C-31-M-12") (options "") (descr "HRO TYPE-C-31-M-12 USB-C receptacle"))
+	(lib (name "FFC_CAMERA") (type "KiCad") (uri "${KIPRJMOD}/libraries/FH12-24S-0.5SH_55_") (options "") (descr "Hirose FH12 24-pin 0.5 mm FFC for the OV2640 camera"))
+	(lib (name "CH") (type "KiCad") (uri "${KIPRJMOD}/libraries/CH340C") (options "") (descr "CH340C USB-UART bridge, SOIC-16"))
+)

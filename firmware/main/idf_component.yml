@@ -1,0 +1,6 @@
+dependencies:
+  espressif/esp32-camera: "^2.0.0"
+  espressif/human_face_detect: "^0.4.1"
+  # led_strip 2.5.x does not compile on ESP-IDF v6 (missing esp_heap_caps.h include);
+  # 3.x builds on ESP-IDF >= 5.2 and uses color_component_format.
+  espressif/led_strip: "^3.0.0"

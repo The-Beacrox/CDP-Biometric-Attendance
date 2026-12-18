@@ -1,0 +1,21 @@
+# ESP-IDF build output
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
+
+# Local Wi-Fi credentials (copy wifi_time_config.h.example)
+firmware/main/wifi_time_config.h
+
+# KiCad local and backup files
+hardware/*.kicad_prl
+hardware/*-backups/
+hardware/.history/
+hardware/~*.lck
+hardware/fp-info-cache
+hardware/_autosave-*
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
